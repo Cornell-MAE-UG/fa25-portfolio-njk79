@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: "MAE 4300 - The Boeing 737 MAX Crisis"
