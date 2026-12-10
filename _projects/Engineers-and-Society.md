@@ -11,7 +11,7 @@ image: assets/images/Boeing-photo.png
 
 This article examines the technical, ethical, organizational, and regulatory failures surrounding the Boeing 737 MAX crisis. The analysis explores the responsibilities engineers have toward society and considers strategies for preventing similar failures.
 
-<embed src="{{ '/assets/pdfs/Boeing-737-MAX-Ethics.pdf' | relative_url }}"
+<embed src="{{ '/assets/pdfs/The-Boeing-737-MAX-Crisis.pdf' | relative_url }}"
        type="application/pdf"
        width="100%"
        height="1000px" />
